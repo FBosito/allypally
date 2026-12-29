@@ -151,6 +151,7 @@ window.ALLYPALLY = {
     { id: 'kx', icon: '🚆', name: 'King\'s Cross Station', sub: 'Züge Richtung Alexandra Palace', lat: 51.53080, lng: -0.12350 },
     { id: 'apstation', icon: '🚉', name: 'Bahnhof Alexandra Palace', sub: 'Von hier ein Stück bergauf', lat: 51.59820, lng: -0.12066 },
     { id: 'ally', icon: '🎯', name: 'Alexandra Palace', sub: 'Darts-WM · Great Hall', lat: 51.59435, lng: -0.13064 },
+    { id: 'truc', icon: '🧥', name: 'TruClothing Wood Green', sub: 'Tweed-Anzüge · 102 High Road, N22 6HE · ein paar Minuten von der U-Bahn Wood Green', lat: 51.59423, lng: -0.10779 },
   ],
 
   routes: [
