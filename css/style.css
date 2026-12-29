@@ -393,6 +393,16 @@ h2, h3 { margin: 0; line-height: 1.25; }
 }
 .legend .l-icon { font-size: 1.3rem; }
 .legend small { display: block; opacity: .7; font-size: .8rem; }
+/* Links */
+.link-list { list-style: none; margin: .2rem 0 0; padding: 0; }
+.link-list li + li { border-top: 1px solid rgb(1 33 105 / .08); }
+.link-list a { display: flex; align-items: center; gap: .75rem; min-height: 52px; padding: .45rem 0; text-decoration: none; color: var(--ink) !important; }
+.link-list .l-icon { font-size: 1.35rem; width: 1.6rem; text-align: center; flex: none; }
+.link-list span:nth-child(2) { flex: 1; }
+.link-list b { display: block; color: var(--navy-2); }
+.link-list small { display: block; opacity: .65; font-size: .82rem; line-height: 1.35; }
+.link-list .l-arrow { opacity: .4; }
+
 .route ol { margin: .4rem 0 0; padding-left: 1.3rem; display: grid; gap: .45rem; }
 
 /* London-Wunschliste */

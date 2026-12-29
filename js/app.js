@@ -42,6 +42,7 @@
     { href: '#/london', icon: '🎡', title: 'London bei Tag', sub: 'Deine Wunschliste' },
     cfg.travel && { href: '#/anreise', icon: '✈️', title: 'Anreise', sub: cfg.travel.title },
     { href: '#/packliste', icon: '🧳', title: 'Packliste', sub: 'Zum Abhaken', wide: !cfg.travel },
+    cfg.links && { href: '#/links', icon: '🔗', title: 'Links & Unterlagen', sub: 'Buchungen, Check-in, Fahrpläne', wide: true },
   ].filter(Boolean);
   $('#tiles').append(...tiles.map((t) => h('a', { class: `tile${t.wide ? ' wide' : ''}`, href: t.href },
     h('span', { class: 't-icon', 'aria-hidden': 'true' }, t.icon),
@@ -192,6 +193,17 @@
       h('h3', {}, t.title), h('ol', {}, t.steps.map((s) => h('li', {}, s))))));
   }
 
+  // ---------- Links ----------
+  if (cfg.links) {
+    $('#linkList').append(...cfg.links.map((g) => h('section', { class: 'card link-group' },
+      h('h3', {}, g.group),
+      h('ul', { class: 'link-list' }, g.items.map((l) => h('li', {},
+        h('a', { href: l.url, target: '_blank', rel: 'noopener' },
+          h('span', { class: 'l-icon', 'aria-hidden': 'true' }, l.icon),
+          h('span', {}, h('b', {}, l.title), l.sub && h('small', {}, l.sub)),
+          h('span', { class: 'l-arrow', 'aria-hidden': 'true' }, '↗'))))))));
+  }
+
   // ---------- Bildnachweise ----------
   $('#creditList').append(...Object.values(cfg.images).map((img) => h('li', {},
     `${img.caption} – Foto: ${img.credit}, `,
@@ -248,7 +260,7 @@
 
   // ---------- Navigation ----------
   const SEEN_KEY = 'allypally.seen';
-  const PAGES = ['intro', 'home', 'spieltage', 'hotel', 'karte', 'london', 'packliste', 'anreise', 'credits'];
+  const PAGES = ['intro', 'home', 'spieltage', 'hotel', 'karte', 'london', 'packliste', 'anreise', 'links', 'credits'];
 
   const show = (id) => {
     document.querySelectorAll('.scene').forEach((s) => {
@@ -263,7 +275,7 @@
 
   const route = () => {
     const page = location.hash.replace(/^#\/?/, '');
-    if (PAGES.includes(page) && (page !== 'anreise' || cfg.travel)) return show(page);
+    if (PAGES.includes(page) && (page !== 'anreise' || cfg.travel) && (page !== 'links' || cfg.links)) return show(page);
     show(localStorage.getItem(SEEN_KEY) ? 'home' : 'intro');
   };
   window.addEventListener('hashchange', route);

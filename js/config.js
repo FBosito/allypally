@@ -275,6 +275,36 @@ window.ALLYPALLY = {
     { id: 'tickets', text: 'Tickets & Buchungsbestätigung am Handy' },
   ],
 
+
+  // Wichtige Links. Keine Buchungscodes – die stehen in den privaten Unterlagen.
+  links: [
+    { group: 'Unsere Unterlagen', items: [
+      { icon: '📁', title: 'Reiseunterlagen', sub: 'Tickets, Buchungen, Pässe & ETA · privat in Google Drive, nur mit Freigabe', url: 'https://drive.google.com/drive/folders/1LNhxQ0phuPX7s_iDtOO3WhacW_16lw4i' },
+      { icon: '🧳', title: 'MyDERTOUR', sub: 'Hotel & Darts-Tickets online abrufen', url: 'https://www.dertour.de/mydertour/' },
+    ]},
+    { group: 'Flüge', items: [
+      { icon: '✈️', title: 'easyJet – Meine Buchungen', sub: 'Passdaten, Online-Check-in, Bordkarten', url: 'https://www.easyjet.com/de/manage/my-bookings' },
+      { icon: '📱', title: 'easyJet-App', sub: 'Bordkarten offline am Handy', url: 'https://www.easyjet.com/de/mobile-app' },
+      { icon: '🛰️', title: 'easyJet Flugstatus', sub: 'Verspätungen & Gate', url: 'https://www.easyjet.com/de/flight-tracker' },
+      { icon: '🇬🇧', title: 'UK-Einreise (ETA)', sub: 'Offizielle Infos der britischen Regierung', url: 'https://www.gov.uk/eta' },
+    ]},
+    { group: 'Unterwegs', items: [
+      { icon: '🚆', title: 'ÖBB Fahrplan', sub: 'Meidling → Flughafen Wien', url: 'https://fahrplan.oebb.at/' },
+      { icon: '🛫', title: 'Flughafen Wien', sub: 'Abflug Freitag', url: 'https://www.viennaairport.com/' },
+      { icon: '🛬', title: 'London Gatwick', sub: 'Ankunft & Shuttle zum South Terminal', url: 'https://www.gatwickairport.com/' },
+      { icon: '🚄', title: 'Thameslink', sub: 'Gatwick ⇄ St Pancras', url: 'https://www.thameslinkrailway.com/' },
+      { icon: '🚇', title: 'TfL Routenplaner', sub: 'U-Bahn & Bus in London', url: 'https://tfl.gov.uk/plan-a-journey/' },
+      { icon: '🕐', title: 'National Rail', sub: 'Live-Abfahrten, auch zum Ally Pally', url: 'https://www.nationalrail.co.uk/' },
+      { icon: '🗺️', title: 'Citymapper London', sub: 'Die beste App für unterwegs', url: 'https://citymapper.com/london' },
+      { icon: '🏔️', title: 'VVT Tirol', sub: 'Öffis von Innsbruck nach Axams', url: 'https://www.vvt.at/' },
+    ]},
+    { group: 'Vor Ort', items: [
+      { icon: '🏨', title: 'Crowne Plaza Kings Cross', sub: 'Unser Hotel', url: 'https://www.ihg.com/crowneplaza/hotels/gb/en/london/lonkc/hoteldetail' },
+      { icon: '🎯', title: 'Alexandra Palace', sub: 'Anfahrt & Infos zur Halle', url: 'https://www.alexandrapalace.com/' },
+      { icon: '🏆', title: 'PDC – Darts-WM', sub: 'Spielplan & Ergebnisse', url: 'https://www.pdc.tv/world-championship' },
+    ]},
+  ],
+
   // Anreise – Flugdaten aus den easyJet-Bestätigungen (ohne Buchungscodes, Namen, Preise)
   travel: {
     title: 'Wien → London → Axams',
