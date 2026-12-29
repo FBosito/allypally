@@ -53,6 +53,9 @@ window.ALLYPALLY = {
     name: 'Crowne Plaza London Kings Cross',
     address: '1 King\'s Cross Road, London WC1X 9HX',
     room: 'Doppelzimmer mit Frühstück',
+    note: 'Beim Check-in den DERTOUR-Voucher zeigen. Das Hotel will eine Kreditkarte als Kaution (Minibar & Co.).',
+    // Privater Drive-Link (nur mit Freigabe sichtbar)
+    voucher: 'https://drive.google.com/file/d/16RfW_e3EQQgYMosDxlC63DfooQkFb7Co/view',
     checkIn: 'Fr, 1. Jänner · ab 15 Uhr',
     checkOut: 'Mo, 4. Jänner · bis 11 Uhr',
     website: 'https://www.ihg.com/crowneplaza/hotels/gb/en/london/lonkc/hoteldetail',
@@ -261,7 +264,9 @@ window.ALLYPALLY = {
   allyTips: [
     'Verkleiden ist im Ally Pally Tradition – je verrückter, desto besser.',
     'Ein selbstgebasteltes „180“-Schild gehört einfach dazu.',
-    'Früh genug da sein: Den genauen Einlass verraten die Tickets.',
+    'Einlass ist 1½ Stunden vor Beginn: Fr 17:30, Sa 18:00, So 18:30 – an den Eingängen gibt es Taschenkontrollen.',
+    'Keine Fußballtrikots oder Fußball-Fanartikel – die werden am Eingang abgenommen.',
+    'Unsere Tische stehen im Innenraum vor der Bühne, ein bisschen wie auf dem Oktoberfest.',
     'Für den Rückweg die letzten Züge und Busse im Blick behalten.',
   ],
 
@@ -286,6 +291,8 @@ window.ALLYPALLY = {
     { group: 'Unsere Unterlagen', items: [
       { icon: '📁', title: 'Reiseunterlagen', sub: 'Tickets, Buchungen, Pässe & ETA · privat in Google Drive, nur mit Freigabe', url: 'https://drive.google.com/drive/folders/1LNhxQ0phuPX7s_iDtOO3WhacW_16lw4i' },
       { icon: '🧳', title: 'MyDERTOUR', sub: 'Hotel & Darts-Tickets online abrufen', url: 'https://www.dertour.de/mydertour/' },
+      { icon: '📞', title: 'DERTOUR Reisebetreuung', sub: 'Bei Problemen unterwegs · +49 69 9588 6400', url: 'tel:+496995886400' },
+      { icon: '☎️', title: 'Hotel anrufen', sub: 'Crowne Plaza Kings Cross · +44 20 7833 3900', url: 'tel:+442078333900' },
     ]},
     { group: 'Flüge', items: [
       { icon: '✈️', title: 'easyJet – Meine Buchungen', sub: 'Passdaten, Online-Check-in, Bordkarten', url: 'https://www.easyjet.com/de/manage/my-bookings' },

@@ -72,6 +72,7 @@
   // ---------- Hotel ----------
   $('#hotelMapsLink').href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${cfg.hotel.name}, ${cfg.hotel.address}`)}`;
   $('#hotelWebLink').href = cfg.hotel.website;
+  if (cfg.hotel.voucher) $('#hotelVoucherLink').href = cfg.hotel.voucher; else $('#hotelVoucherLink').remove();
   $('#hotelPhotos').append(...cfg.hotel.photos.map(figure));
   $('#hoodPhotos').append(...['kingsCross', 'granary', 'stPancras'].map((k) => cfg.images[k]).filter(Boolean).map(figure));
 
