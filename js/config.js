@@ -312,6 +312,8 @@ window.ALLYPALLY = {
   // Anreise – Flugdaten aus den easyJet-Bestätigungen (ohne Buchungscodes, Namen, Preise)
   travel: {
     title: 'Wien → London → Axams',
+    // Ohne Buchungscode im Link – Code + Nachname reichen easyJet zum Ändern/Stornieren.
+    manageUrl: 'https://www.easyjet.com/de/manage/my-bookings',
     flights: [
       {
         label: 'Hinflug · Freitag, 1. Jänner 2027 · EZY8884',
