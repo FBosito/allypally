@@ -295,7 +295,8 @@ window.ALLYPALLY = {
         title: 'Freitag: Von zu Hause zum Flughafen Wien',
         steps: [
           'Gemütlich ausschlafen – es ist ja Neujahr.',
-          'Gegen 11:30 Uhr los: mit dem Taxi ca. 25–30 Minuten, mit den Öffis über den Hauptbahnhof (Railjet oder S-Bahn zum Flughafen) etwas länger.',
+          'Gegen 11:15 Uhr los, ein paar Minuten zu Fuß zum Bahnhof Meidling.',
+          'Mit dem Zug von Meidling zum Flughafen Wien – rund 25 Minuten. Die genaue Verbindung zeigt die ÖBB-App.',
           'Gepäckabgabe bei easyJet von 12:00 bis 13:20, Abflug 14:00.',
         ],
       },
