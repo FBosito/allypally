@@ -60,6 +60,7 @@
     h('div', { class: 's-date' }, fmt(s.start, 'Europe/London', { weekday: 'long', day: 'numeric', month: 'long' })),
     h('h3', {}, s.round),
     h('p', { class: 's-format' }, s.format),
+    s.seats && h('p', { class: 's-format' }, `🪑 ${s.seats}`),
     h('p', {}, s.text),
     h('div', { class: 's-times' },
       h('span', {}, `🇬🇧 ${fmt(s.start, 'Europe/London', { hour: '2-digit', minute: '2-digit' })} Uhr London`),

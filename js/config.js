@@ -23,6 +23,7 @@ window.ALLYPALLY = {
       format: '2 Matches · Best of 9 Sets',
       text: 'Der Auftakt ins neue Jahr: Die letzten Acht kämpfen um den Einzug ins Halbfinale.',
       img: 'stage',
+      seats: 'Tisch V · Reihe 1 · zwei Plätze nebeneinander',
     },
     {
       start: '2027-01-02T19:30:00Z',
@@ -30,6 +31,7 @@ window.ALLYPALLY = {
       format: '2 Matches · Best of 11 Sets',
       text: 'Nur noch vier Spieler. Wer holt sich das Ticket fürs Finale?',
       img: 'semis',
+      seats: 'Tisch T · Reihe 1 · zwei Plätze nebeneinander',
     },
     {
       start: '2027-01-03T20:00:00Z',
@@ -38,6 +40,7 @@ window.ALLYPALLY = {
       text: 'Das Finale um die Sid Waddell Trophy – zum ersten Mal in der Great Hall. Und wir sitzen am Tisch.',
       highlight: true,
       img: 'littler',
+      seats: 'Tisch T · Reihe 1 · zwei Plätze nebeneinander',
     },
   ],
   ticketNote: 'An allen drei Abenden haben wir Tischplätze – mittendrin statt nur dabei.',
@@ -258,8 +261,8 @@ window.ALLYPALLY = {
   ],
 
   packing: [
-    { id: 'pass', text: 'Reisepass – für Großbritannien reicht der Personalausweis nicht' },
-    { id: 'eta', text: 'UK-Einreisegenehmigung (ETA) rechtzeitig in der offiziellen UK-ETA-App beantragen' },
+    { id: 'pass', text: 'Reisepass – für Großbritannien reicht der Personalausweis nicht (✅ beide gültig bis 2033)' },
+    { id: 'eta', text: 'UK-Einreisegenehmigung (ETA) – ✅ für beide genehmigt, gültig bis November 2028' },
     { id: 'apis', text: 'Passdaten bei easyJet unter „Manage Bookings“ eintragen' },
     { id: 'checkin', text: 'Online-Check-in ab 2. Dezember in der easyJet-App – Bordkarten aufs Handy' },
     { id: 'bag', text: 'Koffer max. 23 kg, Handgepäck klein genug für unter den Sitz (45 × 36 × 20 cm)' },
