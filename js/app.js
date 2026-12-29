@@ -65,7 +65,8 @@
     h('p', {}, s.text),
     h('div', { class: 's-times' },
       h('span', {}, `🇬🇧 ${fmt(s.start, 'Europe/London', { hour: '2-digit', minute: '2-digit' })} Uhr London`),
-      h('span', {}, `🇦🇹 ${fmt(s.start, 'Europe/Vienna', { hour: '2-digit', minute: '2-digit' })} Uhr bei uns`)))));
+      h('span', {}, `🇦🇹 ${fmt(s.start, 'Europe/Vienna', { hour: '2-digit', minute: '2-digit' })} Uhr bei uns`)),
+    s.ticket && h('a', { class: 'btn btn-small btn-outline', href: s.ticket, target: '_blank', rel: 'noopener' }, '🎟️ Tickets öffnen'))));
   $('#allyTips').append(...cfg.allyTips.map((t) => h('li', {}, t)));
 
   // ---------- Hotel ----------

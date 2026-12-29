@@ -24,6 +24,7 @@ window.ALLYPALLY = {
       text: 'Der Auftakt ins neue Jahr: Die letzten Acht kämpfen um den Einzug ins Halbfinale.',
       img: 'stage',
       seats: 'Tisch V · Reihe 1 · zwei Plätze nebeneinander',
+      ticket: 'https://drive.google.com/file/d/1BsSum036c3LILp1D766elMFAuoHhx2Iz/view',
     },
     {
       start: '2027-01-02T19:30:00Z',
@@ -32,6 +33,7 @@ window.ALLYPALLY = {
       text: 'Nur noch vier Spieler. Wer holt sich das Ticket fürs Finale?',
       img: 'semis',
       seats: 'Tisch T · Reihe 1 · zwei Plätze nebeneinander',
+      ticket: 'https://drive.google.com/file/d/112f6S_JqBNiFghtrqNS0duUJhY9zareC/view',
     },
     {
       start: '2027-01-03T20:00:00Z',
@@ -41,9 +43,11 @@ window.ALLYPALLY = {
       highlight: true,
       img: 'littler',
       seats: 'Tisch T · Reihe 1 · zwei Plätze nebeneinander',
+      ticket: 'https://drive.google.com/file/d/1BejZvZoBvx6zrFmnaq1fRlw5AafivZtL/view',
     },
   ],
   ticketNote: 'An allen drei Abenden haben wir Tischplätze – mittendrin statt nur dabei.',
+  // Ticket-Links zeigen auf private Drive-Dateien: nur mit Freigabe sichtbar. QR-Codes nie direkt einbinden.
 
   hotel: {
     name: 'Crowne Plaza London Kings Cross',
