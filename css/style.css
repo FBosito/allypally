@@ -432,6 +432,7 @@ h2, h3 { margin: 0; line-height: 1.25; }
 .checklist.wish li[data-checked] label { background: #fff4f5; margin: 0 -.5rem; padding-left: .5rem; padding-right: .5rem; border-radius: 10px; }
 .only-checked li:not([data-checked]) { display: none; }
 .only-checked .wish-group:not(:has(li[data-checked])) { display: none; }
+.flight-card .btn-outline { margin-right: .5rem; }
 .btn-outline { margin-top: .8rem; background: transparent; color: var(--navy) !important; border: 2px solid rgb(1 33 105 / .25); box-shadow: none; }
 
 /* Packliste */

@@ -189,6 +189,7 @@
       h('div', { class: 'f-row' }, end(f.from), h('div', { class: 'f-line', 'aria-hidden': 'true' }, '✈'), end(f.to)),
       f.note && h('p', { class: 'muted' }, f.note),
       f.search && h('a', { class: 'btn btn-small btn-outline', href: f.search, target: '_blank', rel: 'noopener' }, '🔎 Flüge bei Google Flights'),
+      f.boarding && h('a', { class: 'btn btn-small btn-outline', href: f.boarding, target: '_blank', rel: 'noopener' }, '🎫 Bordkarten öffnen'),
       cfg.travel.manageUrl && h('a', { class: 'btn btn-small btn-outline', href: cfg.travel.manageUrl, target: '_blank', rel: 'noopener' }, '✈️ Buchung verwalten · Check-in'))));
     if (cfg.travel.luggage) $('#travel').append(h('p', { class: 'note' }, `🧳 ${cfg.travel.luggage}`));
     $('#travel').append(...(cfg.travel.transfers || []).map((t) => h('div', { class: 'card route' },
